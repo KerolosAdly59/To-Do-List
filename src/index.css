@@ -1,5 +1,23 @@
-@import "tailwindcss";
+/* @import "tailwindcss";
 @plugin "daisyui";
 
 
+@custom-variant dark (&:where(.dark, .dark *)); */
+@import "tailwindcss";
+@plugin "daisyui" {
+  themes: light --default, dark;
+}
+
 @custom-variant dark (&:where(.dark, .dark *));
+
+/* The app is a fixed shell: the task list scrolls, the page does not. */
+html,
+body,
+#root {
+  height: 100%;
+}
+
+body {
+  margin: 0;
+  overscroll-behavior-y: none;
+}

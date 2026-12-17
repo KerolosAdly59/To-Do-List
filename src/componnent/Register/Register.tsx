@@ -88,7 +88,7 @@ const Register = () => {
   }
 
   return (
-    <div className='flex justify-center items-center h-screen bg-white text-black dark:bg-slate-900 '>
+    <div className='flex justify-center items-center h-full bg-white text-black dark:bg-slate-900 '>
       <div className='md:w-[45%] w-72 bg-gray-200 px-5 rounded-2xl shadow-[20px_20px_40px_rgba(0,0,0,0.3)] dark:bg-slate-800 dark:text-white'>
               <h1 className="mb-12 font-bold text-center text-3xl pt-4">Register Now</h1>
 
